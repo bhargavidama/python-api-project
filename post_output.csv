@@ -1,0 +1,2 @@
+data,origin,url,headers.Accept,headers.Accept-Encoding,headers.Authorization,headers.Content-Length,headers.Content-Type,headers.Host,headers.User-Agent,headers.X-Amzn-Trace-Id,json.message
+"{""message"": ""Testing POST request""}",99.39.120.233,https://httpbin.org/post,*/*,"gzip, deflate",Bearer 6b2e088efc1e4b0e9cf84a1d094e3798,35,application/json,httpbin.org,python-requests/2.32.3,Root=1-6945bfec-7854d93308349706201bbc77,Testing POST request

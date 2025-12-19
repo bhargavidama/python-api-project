@@ -1,0 +1,2 @@
+data,json,origin,url,headers.Accept,headers.Accept-Encoding,headers.Authorization,headers.Content-Length,headers.Host,headers.User-Agent,headers.X-Amzn-Trace-Id
+,,99.39.120.233,https://httpbin.org/delete,*/*,"gzip, deflate",Bearer 6b2e088efc1e4b0e9cf84a1d094e3798,0,httpbin.org,python-requests/2.32.3,Root=1-6945bfed-2e3ccc506c75949f4b8e0bc0

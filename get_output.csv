@@ -1,0 +1,2 @@
+origin,url,headers.Accept,headers.Accept-Encoding,headers.Authorization,headers.Host,headers.User-Agent,headers.X-Amzn-Trace-Id
+99.39.120.233,https://httpbin.org/get,*/*,"gzip, deflate",Bearer 6b2e088efc1e4b0e9cf84a1d094e3798,httpbin.org,python-requests/2.32.3,Root=1-6945bfec-1191b439409b435f30a2be55
